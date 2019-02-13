@@ -1,0 +1,4 @@
+Güngör Nakliyat olarak biz müşterilerimize Ambarlı Limanı bölgesini merkez alarak hizmet sunmaktayız. Hizmet verdiğimiz Avcılar, Ambarlı limanı nakliye bölgesindeki siz değerli müşterilerimize Ambarlı Limanı nerede, [Ambarlı Nakliye](https://gungornakliyat.com) Kooperatifi, Ambarlı Limanı nakliyeciler, Ambarlı Limanı özellikleri nedir gibi bilgiye ihtiyaç duyduğunuz birkaç konuda bilgilendirmek istedik.
+
+AMBARLI NEREDE? AMBARLI LİMANI NEREDE? AMBARLI LİMANI ADRESİ? 
+Ambarlı, İstanbul’un Avcılar ilçesine bağlı büyük bir mahalledir. İlçenin güneyinde ve sahil kesimini kapsamaktadır. Ambarlı Limanı da mahallenin kıyı şeridini kapsayacak şekilde konumlandırılmıştır. Dolayısıyla Ambarlı Limanı hangi ilçede sorusunun cevabı da Avcılar’dır. Avcılar Ambarlı posta kodu 34315’tir.
